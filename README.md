@@ -15,10 +15,6 @@ Condensed detachment derives no more than substitution and modus ponens, so O4 i
 
 B. Fitelson and M. Walsh, *New Short(est) Single Axioms for Classical Logic* (forthcoming, Australasian Journal of Logic), list O4 as the last unsettled 17-symbol C/o candidate. By their Theorem 3, the result means no single axiom for C/o has fewer than 19 symbols.
 
-## What is claimed
-
-Lines 14-56 of the file state the problem: formulas, two-valued truth, substitution, the axiom, derivability and `Goal`. Reading those lines is enough to know what is proved; Lean checks the rest.
-
 ## How the proof works
 
 The proof defines a set of formulas by eleven formation rules and shows three things about it:
@@ -38,7 +34,3 @@ The `lean-toolchain` file pins that version under elan. Without elan's directory
     elan run leanprover/lean4:v4.33.1 lean O4Refutation.lean
 
 The last two lines of output list the axioms the proofs use: only `propext`, `Classical.choice` and `Quot.sound`.
-
-## Provenance
-
-GPT-6.3 Astra wrote the main proof, working alone with no internet access and given only the problem statement. The `notL4` lemma was added during review and reuses Astra's invariant unchanged.
