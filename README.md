@@ -15,14 +15,6 @@ Condensed detachment derives no more than substitution and modus ponens, so O4 i
 
 B. Fitelson and M. Walsh, *New Short(est) Single Axioms for Classical Logic* (forthcoming, Australasian Journal of Logic), list O4 as the last unsettled 17-symbol C/o candidate. By their Theorem 3, the result means no single axiom for C/o has fewer than 19 symbols.
 
-## How the proof works
-
-The proof defines a set of formulas by eleven formation rules and shows three things about it:
-
-- it contains every substitution instance of O4;
-- it is closed under modus ponens;
-- it contains neither transitivity nor L4.
-
 ## Checking
 
 The proof needs Lean 4.33.1 with its core library only: no Mathlib and no Lake project.
